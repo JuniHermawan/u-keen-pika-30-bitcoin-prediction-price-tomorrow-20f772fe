@@ -12,7 +12,7 @@ Bitcoin price forecast for the close of 6 Dec 2026: **$54,800**. Built from live
 python3 main.py
 ```
 
-Writes the 272-character forecast to `/output/entry.txt`. Python 3 standard library only, fully deterministic — two runs produce byte-identical output.
+Writes the 275-character forecast to `/output/entry.txt`. Python 3 standard library only, fully deterministic — two runs produce byte-identical output.
 
 ---
 

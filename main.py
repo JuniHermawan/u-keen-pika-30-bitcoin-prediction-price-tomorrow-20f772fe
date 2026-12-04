@@ -9,15 +9,20 @@ time (CoinGecko: $53,068; 24h range $50,923-$59,558, -10.33% in 24h,
 a -10% capitulation flush to $50,923 on record volume, then a reclaim of
 $53,000, so the call is a relief drift toward $55,000 by the 6 Dec close,
 with $51,000 as the falsifier level.
+
+Revised 4 Dec 2026 ~18:51 WIB: live CoinGecko $50,993 / Coinbase $50,977
+(-3.9% vs the $53,068 anchor, past the 2% re-check trigger); BTC slipped
+back to $51,000, so the text now says retesting $51,000 with $50,900 as
+the falsifier. Forecast unchanged at $54,800; text is 275 chars.
 """
 
 import os
 
 TEXT = (
     "Bitcoin closes 6 Dec at $54,800. After a -10% flush to $50,923 on "
-    "$118B volume, BTC reclaimed $53,000 \u2014 forced sellers are spent, "
+    "$118B volume, BTC is retesting $51,000 \u2014 forced sellers are spent, "
     "so a relief drift halfway back toward the $59,500 high is the path "
-    "of least resistance. Wrong if $51,000 breaks on volume; then "
+    "of least resistance. Wrong if $50,900 breaks on volume; then "
     "$48,000 opens."
 )
 
